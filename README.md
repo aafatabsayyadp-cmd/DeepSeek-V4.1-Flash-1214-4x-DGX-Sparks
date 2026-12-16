@@ -69,6 +69,11 @@ Measured with [**sparkDash**](https://github.com/MiaAI-Lab/sparkDash) on four DG
 
 ## Quick start
 
+> **Installing from scratch?** [`INSTALL.md`](INSTALL.md) walks through the whole setup (OS prerequisites,
+> fleet file, build, weights, systemd). `./scripts/install.sh --check` reports what is missing, and
+> `./scripts/install.sh --yes` checks/installs host prerequisites, writes `scripts/local.sh` and the
+> fleet file, and builds the engine and frontend.
+
 ### 1. Prerequisites
 
 - Four DGX Spark / GB10 boxes (`spark1`–`spark4`), passwordless SSH from rank 0 to ranks 1–3, Ubuntu 24.04 with CUDA 13.0, `libibverbs-dev`, CMake 3.28+, Rust (`cargo`), Python 3, `rsync`, `curl`, `flock`, `hf` (or `huggingface-cli`), and `kho=off` in `/proc/cmdline` on every box.
